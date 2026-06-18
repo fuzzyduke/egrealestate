@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PlanBrief AI (egrealestate)
 
-## Getting Started
+**PlanBrief AI** is a web-based pre-design exploration tool that helps property owners, developers, and agents turn vague space requirements into clear, visual 2D floor-plan concepts.
 
-First, run the development server:
+*Note: This tool generates concept layouts for visual brainstorming only and does not replace licensed building professionals.*
 
+## Current Status
+- Project scaffolding initialized using Next.js.
+- Functional product document and architecture specs written.
+- Moving towards Phase 1 MVP (2D Concept Generation).
+
+## Implemented Features
+- Basic Next.js App Router setup.
+- Initial DOX documentation.
+
+## Planned / Wishlist Features
+- AI-assisted layout generation parsing complex textual requirements.
+- 2D SVG Blueprint rendering engine.
+- Consultant/Designer Marketplace for layout auditing and refinement.
+- Export to JSON, PDF, and PNG formats.
+- Comprehensive layout scoring system.
+
+## Tech Stack
+- Frontend: Next.js, React, Tailwind CSS, TypeScript.
+- Rendering: SVG-based generation.
+
+## Local Setup
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Documentation (DOX)
+This project follows the DOX methodology to ensure that future plans and wishlist items are preserved alongside current implementations.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [DOX Methodology](DOX.md)
+- [Project Brief](docs/project-brief.md)
+- [Current State](docs/current-state.md)
+- [Roadmap](docs/roadmap.md)
+- [Architecture](docs/architecture.md)
